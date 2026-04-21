@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="springboot和vue租房管理系统黄黑蓝">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/admin.zip!/" />
+      <root url="jar://$PROJECT_DIR$/springboot94sk3.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
